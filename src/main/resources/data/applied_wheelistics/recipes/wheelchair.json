@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "QKQ",
+    "GPG",
+    "IFI"
+  ],
+  "key": {
+    "Q": {
+      "item": "ae2:quartz_glass"
+    },
+    "K": {
+      "item": "minecraft:dried_kelp"
+    },
+    "G": {
+      "item": "ae2:fluix_crystal"
+    },
+    "P": {
+      "item": "ae2:engineering_processor"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "ae2:fluix_dust"
+    }
+  },
+  "result": {
+    "item": "applied_wheelistics:wheelchair",
+    "count": 1
+  }
+}
