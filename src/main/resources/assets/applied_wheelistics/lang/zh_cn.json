@@ -1,0 +1,10 @@
+{
+  "item.applied_wheelistics.wheelchair": "应用轮椅学",
+  "entity.applied_wheelistics.wheelchair": "应用轮椅学",
+  "tooltip.applied_wheelistics.cards": "已安装加速卡：%s / 4",
+  "tooltip.applied_wheelistics.controls": "E：打开坐骑栏  空格：脱离 ME 线缆  潜行：下车",
+  "gui.applied_wheelistics.mode.0": "正常模式",
+  "gui.applied_wheelistics.mode.1": "邦友的酒（不旋转）",
+  "gui.applied_wheelistics.mode.2": "邦友的酒（旋转）",
+  "gui.applied_wheelistics.button": "样式：%s"
+}

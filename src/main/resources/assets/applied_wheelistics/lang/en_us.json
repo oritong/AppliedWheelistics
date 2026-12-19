@@ -1,0 +1,10 @@
+{
+  "item.applied_wheelistics.wheelchair": "Applied Wheelistics",
+  "entity.applied_wheelistics.wheelchair": "Applied Wheelistics",
+  "tooltip.applied_wheelistics.cards": "Installed speed cards: %s / 4",
+  "tooltip.applied_wheelistics.controls": "E: seat inventory  Jump: leave cable  Sneak: dismount",
+  "gui.applied_wheelistics.mode.0": "Wheelchair",
+  "gui.applied_wheelistics.mode.1": "Bangyou's Bounce",
+  "gui.applied_wheelistics.mode.2": "Bangyou's Bounce Spin",
+  "gui.applied_wheelistics.button": "Style: %s"
+}
